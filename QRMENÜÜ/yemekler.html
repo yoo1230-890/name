@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tatlılar - Lezzet Durağı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="ust-alan">
+      <h1 class=""><strong>LEZZET DURAĞI</strong></h1>
+      <h6 class=""><em>YEMEĞİN KEYFİNİ ÇIKARIN</em></h6>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="corbalar.html">Çorbalar</a>
+        <a href="yemekler.html" class="aktif">FastFood</a>
+        <a href="icecekler.html">İçecekler</a>
+        <a href="tatlilar.html">Tatlılar</a>
+        <a class="aq1" href="ozel.html">Bugüne Özel</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Fast Food</h1>
+      <div class="satir">
+        <div class="pop8">
+          <img src="Pizza.jpg" alt="Pizza" />
+          <h3>Pizza</h3>
+          <p>480 kcal</p>
+          <p>Alerjen: Gluten, süt, yumurta</p>
+          <p class="fiyat">120 TL</p>
+          <button class="siparis" onclick="siparisVer('Pizza')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop9">
+          <img src="citir-tavuk-burger.jpg" alt="Çıtır Tavuk Burger" />
+          <h3>Çıtır Tavuk Burger</h3>
+          <p>520 kcal</p>
+          <p>Alerjen: Gluten, süt, yumurta</p>
+          <p class="fiyat">130 TL</p>
+          <button class="siparis" onclick="siparisVer('Çıtır Tavuk Burger')">
+            Sipariş Ver
+          </button>
+        </div>
+
+        <div class="pop11">
+          <img src="Lahmacun.jpg" alt="Lahmacun" />
+          <h3>Lahmacun</h3>
+          <p>480 kcal</p>
+          <p>Alerjan:Süt,Yumurta,Gluten</p>
+          <p class="fiyat">90 TL</p>
+          <button class="siparis" onclick="siparisVer('Lahmacun')">
+            Sipariş Ver
+          </button>
+        </div>
+        
+        <div class="pop12">
+          <img src="Et Dürüm.jpg" alt="Et Dürüm">
+          <h3>Et Dürüm</h3>
+          <p>450 kcal</p>
+          <p>Alerjan:Et</p>
+          <p class="fiyat">200 TL</p>
+          <button class="siparis" onclick="siparisVer('Et Dürüm')">
+            Sipariş Ver
+        </div>
+        <div class="pop13">
+          <img src="Tavuk Dürüm.jpg" alt="Tavuk Dürüm">
+          <h3>Tavuk Dürüm</h3>
+          <p>500 Klac</p>
+          <p>Alerjan:Tavuk</p>
+          <p class="fiyat">170 TL</p>
+          <button class="siparis" onclick="siparisVer('Tavuk Dürüm')">
+            Sipariş Ver
+          </button>
+        </div>
+
+        <div class="pop14">
+          <img src="Hotdog.jpg" alt="HotDog">
+          <h3>Hot Dog</h3>
+          <p>350 kcal</p>
+          <p>alerjan:Sosis</p>
+          <p class="fiyat">120 TL</p>
+          <button class="siparis" onclick="siparisVer('HotDog')">
+            Sipariş Ver
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="fot1">Lezzet Durağı - Tüm hakları saklıdır</footer>
+    <script>
+      function siparisVer(yemek) {
+        alert(yemek + " siparişin alındı, afiyet olsun!");
+      }
+    </script>
+  </body>
+</html>

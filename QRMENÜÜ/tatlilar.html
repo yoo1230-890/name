@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tatlılar - Lezzet Durağı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="ust-alan">
+      <h1 class=""><strong>LEZZET DURAĞI</strong></h1>
+      <h6 class=""><em>YEMEĞİN KEYFİNİ ÇIKARIN</em></h6>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="corbalar.html">Çorbalar</a>
+        <a href="yemekler.html">FastFood</a>
+        <a href="icecekler.html">İçecekler</a>
+        <a href="tatlilar.html" class="aktif">Tatlılar</a>
+        <a class="aq1" href="ozel.html">Bugüne Özel</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Tatlılar</h1>
+      <div class="satir">
+        <div class="pop8">
+          <img
+            src="San Sebastian Cheesecake.jpg"
+            alt="San Sebastian Cheesecake"
+          />
+          <h3>San Sebastian Cheesecake</h3>
+          <p>480 kcal</p>
+          <p>Alerjen: Gluten, süt, yumurta</p>
+          <p class="fiyat">120 TL</p>
+          <button
+            class="siparis"
+            onclick="siparisVer('San Sebastian Cheesecake')"
+          >
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop9">
+          <img src="Çikolatalı Sufle.jpg" alt="Çikolatalı Sufle" />
+          <h3>Çikolatalı Sufle</h3>
+          <p>520 kcal</p>
+          <p>Alerjen: Gluten, süt, yumurta</p>
+          <p class="fiyat">130 TL</p>
+          <button class="siparis" onclick="siparisVer('Çikolatalı Sufle')">
+            Sipariş Ver
+          </button>
+        </div>
+
+        <div class="pop10">
+          <img src="Waffle.jpg" alt="Çikolatalı Dondurmalı Waffle" />
+          <h3>Çikolatalı Waffle</h3>
+          <p>680 kcal</p>
+          <p>Alerjan:Süt,yumurta,gluten</p>
+          <p class="fiyat">320 TL</p>
+          <button class="siparis" onclick="siparisVer('Çikolatalı  Waffle')">
+            Sipariş Ver
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="fot1">Lezzet Durağı - Tüm hakları saklıdır</footer>
+    <script>
+      function siparisVer(yemek) {
+        alert(yemek + " siparişin alındı, afiyet olsun!");
+      }
+    </script>
+  </body>
+</html>

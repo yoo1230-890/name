@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anasayfa - Lezzet Durağı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="ust-alan">
+      <h1 class=""><strong>LEZZET DURAĞI</strong></h1>
+      <h6 class=""><em>YEMEĞİN KEYFİNİ ÇIKARIN</em></h6>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="corbalar.html">Çorbalar</a>
+        <a href="yemekler.html">FastFood</a>
+        <a href="icecekler.html">İçecekler</a>
+        <a href="tatlilar.html">Tatlılar</a>
+        <a href="ozel.html" class="aktif">Bugüne Özel</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Popüler Menüler</h1>
+      <div class="satir">
+        <div class="pop1">
+          <img src="TabakCips.jpg" alt="Çıtır Patates" />
+          <h3>Çıtır Patates</h3>
+          <p>650 kcal</p>
+          <p>Alerjen: Yok</p>
+          <p class="eski-fiyat">180 TL</p>
+          <p class="indirimli-fiyat">150</p>
+          <button class="siparis" onclick="siparisVer('Çıtır')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop2">
+          <img src="Tabak Cips.jpg" alt="Tabak Cips" />
+          <h3>Tabak Cips</h3>
+          <p>450 kcal</p>
+          <p>Alerjen: Yok</p>
+          <p class="eski-fiyat">160 TL</p>
+          <p class="indirimli-fiyat">130 Tl</p>
+          <button class="siparis" onclick="siparisVer('Tabak Cips')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop3">
+          <img src="Bitterli Magnolia.jpg" alt="Bitterli Magnolia" />
+          <h3>Bitterli Magnolia</h3>
+          <p>950 kcal</p>
+          <p>Alerjen:Yok</p>
+          <p class="eski-fiyat">220 TL</p>
+          <p class="indirimli-fiyat">130 TL</p>
+
+          <button class="siparis" onclick="siparisVer('Bitterli Magnolia')">
+            Sipariş Ver
+          </button>
+        </div>
+      </div>
+
+      <h1>Kategoriler</h1>
+      <div class="satir">
+        <div class="kategori">
+          <a href="yemekler.html"><h2>Yemekler</h2></a>
+        </div>
+        <div class="kategori">
+          <a href="icecekler.html"><h2>İçecekler</h2></a>
+        </div>
+        <div class="kategori">
+          <a href="tatlilar.html"><h2>Tatlılar</h2></a>
+        </div>
+        <div class="kategori">
+          <a href="ozel.html"><h2>Bugüne Özel</h2></a>
+        </div>
+      </div>
+    </main>
+    <footer class="fot1">Copyright Lezzet Durağı - Tüm hakları saklıdır</footer>
+    <script>
+      function siparisVer(yemek) {
+        alert(yemek + " siparişin alındı, afiyet olsun!");
+      }
+    </script>
+  </body>
+</html>

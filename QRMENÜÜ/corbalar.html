@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tatlılar - Lezzet Durağı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="ust-alan">
+      <h1 class=""><strong>LEZZET DURAĞI</strong></h1>
+      <h6 class=""><em>YEMEĞİN KEYFİNİ ÇIKARIN</em></h6>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="corbalar.html" class="aktif">Çorbalar</a>
+        <a href="yemekler.html">FastFood</a>
+        <a href="icecekler.html">İçecekler</a>
+        <a href="tatlilar.html">Tatlılar</a>
+        <a class="aq1" href="ozel.html">Bugüne Özel</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Çorbalar</h1>
+      <div class="satir">
+        <div class="pop15">
+          <img src="tarhana.jpg" alt="Tarhana Çorbası" />
+          <h3>Tarhana Çorbası</h3>
+          <p>450 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">200TL</p>
+          <button class="siparis" onclick="siparisVer('Tarhana Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+
+        <div class="pop16">
+          <img src="Ezogelin çorbası.jpg" alt="Mercimek Çorbası" />
+          <h3>Mercimek Çorbası</h3>
+          <p>100 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">200 TL</p>
+          <button class="siparis" onclick="siparisVer('Mercimek Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop17">
+          <img src="DomatesÇorbası.jpg" alt="Domatesi Çorbası" />
+          <h3>Domates Çorbası</h3>
+          <p>120 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">120 TL</p>
+          <button class="siparis" onclick="siparisVer('Domates Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop18">
+          <img src="Yayla Çorbası.jpg" alt="Yayla Çorbası" />
+          <h3>Yayla Çorbası</h3>
+          <p>100 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">100 TL</p>
+          <button class="siparis" onclick="siparisVer('Yayla Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop19">
+          <img src="Şehriye Çorbası.jpg" alt="Şehriye Çorbası" />
+          <h3>Şehriye Çorbası</h3>
+          <p>90 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">120 TL</p>
+          <button class="siparis" onclick="siparisVer('Şehriye Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+        <div class="pop20">
+          <img src="Düğün Çorbası.jpg" alt="Düğün Çorbası" />
+          <h3>Düğün Çorbası</h3>
+          <p>100 kcal</p>
+          <p>Alerjan: Yok</p>
+          <p class="fiyat">100 TL</p>
+          <button class="siparis" onclick="siparisVer('Düğün Çorbası')">
+            Sipariş Ver
+          </button>
+        </div>
+      </div>
+    </main>
+    <footer class="fot1">Lezzet Durağı - Tüm hakları saklıdır</footer>
+    <script>
+      function siparisVer(yemek) {
+        alert(yemek + " siparişin alındı, afiyet olsun!");
+      }
+    </script>
+  </body>
+</html>

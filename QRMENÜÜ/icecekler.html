@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İçecekler - Lezzet Durağı</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="ust-alan">
+      <h1 class=""><strong>LEZZET DURAĞI</strong></h1>
+      <h6 class=""><em>YEMEĞİN KEYFİNİ ÇIKARIN</em></h6>
+      <nav>
+        <a href="index.html" >Ana Sayfa</a>
+        <a href="corbalar.html">Çorbalar</a>
+        <a href="yemekler.html" >FastFood</a>
+        <a href="icecekler.html" class="aktif">İçecekler</a>
+        <a href="tatlilar.html" >Tatlılar</a>
+        <a class="aq1" href="ozel.html" >Bugüne Özel</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>İçecekler</h1>
+      <div class="satir">
+      <div class="pop5">
+        <img src="ayran.jpg" alt="Ayran" />
+        <h3>Ayran</h3>
+        <p>90 kcal</p>
+        <p>Alerjen: Süt</p>
+        <p class="fiyat">30 TL</p>
+        <button class="siparis" onclick="siparisVer('Ayran')">Sipariş Ver</button>
+      </div>
+      <div class="pop6">
+        <img src="gazoz.jpg" alt="Gazoz" />
+        <h3>Gazoz</h3>
+        <p>140 kcal</p>
+        <p>Alerjen: Yok</p>
+        <p class="fiyat">40 TL</p>
+        <button class="siparis" onclick="siparisVer('Gazoz')">Sipariş Ver</button>
+      </div>
+      <div class="pop7">
+        <img src="kola.jpg" alt="Kola" />
+        <h3>Kola</h3>
+        <p>150 kcal</p>
+        <p>Alerjen: Süt</p>
+        <p class="fiyat">45 TL</p>
+        <button class="siparis" onclick="siparisVer('Büyük Ayran')">Sipariş Ver</button>
+      </div>
+      </div>
+    </main>
+    <footer class="fot1">
+      Lezzet Durağı - Tüm hakları saklıdır
+    </footer>
+    <script>
+      function siparisVer(yemek) {
+        alert(yemek + " siparişin alındı, afiyet olsun!");
+      }
+    </script>
+  </body>
+</html>
